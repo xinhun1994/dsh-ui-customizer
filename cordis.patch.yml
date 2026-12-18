@@ -1,0 +1,15 @@
+# dsh-ui-customizer bundle patch: mounts the Host half (settings + background
+# image storage routes) and lets the Client half (`./client`) render the
+# 「界面定制」sidebar entry and panel.
+#
+# Config keys (all optional):
+#   dataDir        设置与背景图目录；留空用 $DSH_HOME/dsh-ui-customizer
+#   maxImageBytes  单张背景图允许的最大字节数（默认 12582912 = 12 MB）
+# @AI-Begin kM7pQ 20261023 DSH
+- insert:
+    - id: ui-customizer
+      name: 'dsh-ui-customizer'
+      config:
+        dataDir: ''
+        maxImageBytes: 12582912
+# @AI-End kM7pQ 20261023 DSH

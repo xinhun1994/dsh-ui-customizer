@@ -1,0 +1,39 @@
+{
+  "name": "dsh-ui-customizer",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "description": "界面定制：更换 DSH Web 界面的背景颜色、背景图片（上传 / 填充 / 模糊 / 遮罩 / 面板透明）、自动清晰度保护（按背景图明暗自动保证文字与标题对比度）、浏览器页面标题，按最近任务时间自动排列侧栏工作区；设置持久化在本机。",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "icon.svg",
+    "locale/*.json",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
